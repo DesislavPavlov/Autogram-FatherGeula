@@ -186,9 +186,12 @@
       "file_id": "1eFg9kGieE9q5ufvVYt9taaS9Biu39hmA",
       "file": "2026-10-15 One Pinch of Incense.mp4",
       "planned": "2026-12-03",
-      "status": "queued",
-      "posted_on": null,
-      "media_id": null
+      "status": "posted",
+      "posted_on": "2026-12-03",
+      "media_id": "17997436326059383",
+      "caption": "Why early Christians died rather than burn one pinch of incense for the emperor. It looked like nothing.\n\nUnder Rome, the persecutors rarely demanded that a Christian curse Christ outright. That would have been too obvious. They asked for something small: a pinch of incense thrown on the fire before the emperor's image. A formality. Do it, take your certificate, go home to your family. Nobody would even know.\n\nMen refused. Soldiers. Farmers. Young men barely grown. They stood before a fire that would have cost them nothing to feed, and they said no. Many died for that refusal.\n\nWhy not just do it? Throw the incense, keep your life, believe in your heart. I have asked it too.\n\nBecause they understood what we have forgotten. There is no such thing as a small compromise. A man does not lose his integrity in one great betrayal. He loses it in a gesture so small he can explain it away.\n\n\"He that is faithful in that which is least is faithful also in much.\" Luke 16:10.\n\nNobody is asking you to burn incense to Caesar, brother. They are asking for five more minutes. One more scroll. One more \"I will start properly tomorrow.\"\n\nIt is always a pinch of incense. It always looks small enough to justify.\n\nSend this to the brother who keeps telling himself it is only a small thing.",
+      "first_comment_id": "18086781758402684",
+      "permalink": "https://www.instagram.com/reel/Dgeg5nPuwZK/"
     },
     {
       "n": 16,
@@ -494,6 +497,16 @@
       "posted_on": null,
       "media_id": null,
       "note": "Duplicate upload in reels folder: '2026-11-30 45 - THE CORNER OF YOUR ROOM (2).mp4' (1J7G5pED1kUSXZJovGOF3NVBVLSMdzH0N, same size) - not queued separately"
+    },
+    {
+      "n": 46,
+      "title": "The Face Brighter Than the Sun",
+      "file_id": "11AZzmHNp2uLyMW9MQSLLfwpIJyhp4zMz",
+      "file": "2026-12-02 46 - THE FACE BRIGHTER THAN THE SUN.mp4",
+      "planned": "2027-01-08",
+      "status": "queued",
+      "posted_on": null,
+      "media_id": null
     }
   ]
 }
