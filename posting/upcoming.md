@@ -2,60 +2,70 @@ FATHER GEULA — UPCOMING CAPTIONS
 
 Edit any caption between the markers. Whatever is here at 08:40 on its day gets posted. The FIRST_COMMENT block (hashtags) is posted as the first comment. Saturdays are skipped.
 
-=== 2026-11-17 · The Manifesto ===
+=== 2026-12-06 · The Desert Fathers Solved Intrusive Thoughts ===
 <<<CAPTION
-Motivation won't save you. Here is what an Orthodox priest actually believes about the man who feels soft.
+How to deal with intrusive thoughts, the way the Desert Fathers did, 1,600 years before anyone had a clinic.
 
-You were not born soft. You were made soft — by the screen, by comfort, by a thousand small surrenders you stopped noticing years ago.
+A thought arrives that you did not invite and do not want. And you do two things wrong at once. You panic, and then you argue with it.
 
-The shame you carry is not your enemy. It is the last honest thing left in you: the part that still remembers who you were meant to be.
+The Desert Fathers had a word for these: logismoi. Intruding thoughts. They studied them the way a physician studies a disease.
 
-I will not comfort you. I will tell you the truth, and what men have done about it for two thousand years. Prayer. Fasting. Iron. Cold. Silence.
+What they worked out is simple. The thought arriving is not the sin. You did not choose it. What matters is what you do in the next few seconds.
 
-Kneel. Choose. Begin.
+Do not fight it. Do not entertain it. Both are engagement, and both feed it. Notice the thought, refuse it the conversation, and turn your attention elsewhere, usually to prayer.
 
-Follow if you would rather have the truth than another morning routine.
+Modern therapists have arrived at something remarkably similar. It only took us a millennium and a half.
+
+"Casting down imaginations… and bringing into captivity every thought to the obedience of Christ." 2 Corinthians 10:5.
+
+Every thought. Not every feeling. Not every impulse. Your attention is the one thing in this world you actually govern.
+
+You cannot stop the birds flying over your head, brother. You can stop them building a nest in your hair.
+
+If the thoughts are relentless and frightening, speak to a doctor as well as a priest. That is not a lack of faith.
+
+Save this for the next time a thought you did not ask for will not leave.
 CAPTION>>>
 <<<FIRST_COMMENT
-#orthodoxchristian #orthodoxpriest #christianmen #prayerandfasting #easternorthodox
+#desertfathers #intrusivethoughts #logismoi #orthodoxspirituality
 FIRST_COMMENT>>>
 
-=== 2026-11-18 · Why the Hebrew Name ===
+=== 2026-12-07 · Hammer — Luke 9:23 ===
 <<<CAPTION
-Why does a Christian priest have a Hebrew name? Geula means redemption, and the contradiction is the whole testimony.
+Luke 9:23 explained: what does it mean to take up your cross daily? Not once. Every morning.
 
-For a thousand years Israel waited for redemption. The prophets named it. The psalms bled for it.
+"If any man will come after me, let him deny himself, and take up his cross daily, and follow me." Luke 9:23.
 
-"He sent redemption unto his people: he hath commanded his covenant for ever." Psalm 111:9.
+Most men want to follow something greater. Few want to hear the price. Christ did not say take up your cross when you feel inspired. He said daily.
 
-The name I carry is not a prayer for something still coming. It says the Redeemer has already come.
+A cross you carry only on the good days is not a cross. It is a mood.
 
-Your Egypt might be a phone, or a habit you cannot say out loud. Your redemption is not a feeling, a course or a routine. It is a Person.
-
-"Choose you this day whom ye will serve." Joshua 24:15.
-
-Send this to the man who thinks the waiting is still going on.
+Pick it up again tomorrow morning, brother. Save this for the morning you do not want to.
 CAPTION>>>
 <<<FIRST_COMMENT
-#geula #hebrewmeaning #orthodoxpriest #orthodoxchristian
+#luke923 #takeupyourcross #denyyourself #orthodoxchristian
 FIRST_COMMENT>>>
 
-=== 2026-11-19 · The Robber Who Became a Saint ===
+=== 2026-12-08 · On Pornography ===
 <<<CAPTION
-St Moses the Black: slave, thief and gang leader in 4th-century Egypt. The Church calls him a saint. Here is how.
+How to quit porn when willpower keeps failing. A priest on why shame never worked, and what the fathers did instead.
 
-Tradition says he led some seventy-five robbers along the Nile. Hiding from the authorities, he stumbled into the desert monastery at Scetis, and the quiet of the monks broke him open.
+You have been shouted at enough about this, and it did not work. Shame has never made a single man free.
 
-It did not go smoothly. The violence did not leave him overnight. He struggled for years and was convinced he would never be holy enough.
+What you are fighting is not a magazine under a mattress. It is an infinite, engineered machine, built by people who studied exactly how a man's attention breaks. And you have been fighting it with willpower, alone, in the same room, at the same hour, every night. Of course you are losing.
 
-When the brothers once gathered to condemn another man, he walked in carrying a leaking jug. My sins run out behind me where I cannot see them, he said, and today I have come to judge another.
+The fathers did not fight the passions where they were strongest. They cut off the approach: the idle hour, the empty room, the boredom that always comes first.
 
-He died a priest, refusing to raise his hand against the raiders who killed him.
+So change the terrain, not just your resolve. The phone leaves the bedroom. The empty hour gets filled. And you tell one man, because a thing said out loud to another human being loses half its power.
 
-"Where sin abounded, grace did much more abound." Romans 5:20.
+If you fall, the fall is not the end. The despair afterwards has ruined more men than the act ever did.
 
-You are not too far gone, brother. Save this for the day you think you are.
+"For a just man falleth seven times, and riseth up again." Proverbs 24:16.
+
+If it has a real hold on your life, a priest, a counselor or a recovery group is not weakness. It is the one man you tell.
+
+Save this for the night after you fall.
 CAPTION>>>
 <<<FIRST_COMMENT
-#mosestheblack #desertfathers #orthodoxsaints #churchhistory
+#pornaddictionrecovery #quitporn #christianmen #orthodoxchristian
 FIRST_COMMENT>>>
