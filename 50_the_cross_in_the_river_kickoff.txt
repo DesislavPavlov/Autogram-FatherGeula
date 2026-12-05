@@ -1,0 +1,2 @@
+Father Geula production job: “50 - THE CROSS IN THE RIVER”.
+The attached 50_the_cross_in_the_river_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 50_the_cross_in_the_river_flow_job.zip.
