@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-05T00:11:37+00:00",
+  "run_id": "47452438787",
+  "status": "bundled",
+  "jobs": [
+    {
+      "audio": "50 - THE CROSS IN THE RIVER.mp3",
+      "script": "50 - THE CROSS IN THE RIVER.txt"
+    }
+  ],
+  "problems": [
+    "1 more job(s) waiting for later runs: 51 - WHO ARE YOU TO JUDGE ME.mp3"
+  ],
+  "bundles": [
+    {
+      "slug": "50_the_cross_in_the_river",
+      "zip": "50_the_cross_in_the_river_input.zip",
+      "kickoff_file": "50_the_cross_in_the_river_kickoff.txt",
+      "kickoff": "Father Geula production job: “50 - THE CROSS IN THE RIVER”.\nThe attached 50_the_cross_in_the_river_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 50_the_cross_in_the_river_flow_job.zip.",
+      "mb": 2.28
+    }
+  ],
+  "moved": [
+    "50 - THE CROSS IN THE RIVER.mp3",
+    "50 - THE CROSS IN THE RIVER.txt"
+  ],
+  "error": null
+}
