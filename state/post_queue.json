@@ -224,9 +224,12 @@
       "file_id": "1oTkCZcg8LTSYlRpWVhlyXij911ViGAHv",
       "file": "2026-09-29 18 — HAMMER — Luke 9 23.mp4",
       "planned": "2026-12-07",
-      "status": "queued",
-      "posted_on": null,
-      "media_id": null
+      "status": "posted",
+      "posted_on": "2026-12-07",
+      "media_id": "18120844010091248",
+      "caption": "Luke 9:23 explained: what does it mean to take up your cross daily? Not once. Every morning.\n\n\"If any man will come after me, let him deny himself, and take up his cross daily, and follow me.\" Luke 9:23.\n\nMost men want to follow something greater. Few want to hear the price. Christ did not say take up your cross when you feel inspired. He said daily.\n\nA cross you carry only on the good days is not a cross. It is a mood.\n\nPick it up again tomorrow morning, brother. Save this for the morning you do not want to.",
+      "first_comment_id": "18037772468674429",
+      "permalink": "https://www.instagram.com/reel/Dgo0BH3qlK5/"
     },
     {
       "n": 19,
@@ -529,6 +532,26 @@
       "file_id": "19OUQrHpUH2rCYwcIYcBge20SXb_xueby",
       "file": "2026-12-04 48 - THE VERSE THAT WAS FOR HIM.mp4",
       "planned": "2027-01-11",
+      "status": "queued",
+      "posted_on": null,
+      "media_id": null
+    },
+    {
+      "n": 49,
+      "title": "How to Apologise Like a Man",
+      "file_id": "1wV1m4j91N4HFr98lacjKWG0xR7iB0MHF",
+      "file": "2026-12-06 49 - HOW TO APOLOGISE LIKE A MAN.mp4",
+      "planned": "2027-01-12",
+      "status": "queued",
+      "posted_on": null,
+      "media_id": null
+    },
+    {
+      "n": 50,
+      "title": "The Cross in the River",
+      "file_id": "1BEIavSzRoJCN_bvLI7sRBIP5Xn-oCgOF",
+      "file": "2026-12-06 50 - THE CROSS IN THE RIVER.mp4",
+      "planned": "2027-01-13",
       "status": "queued",
       "posted_on": null,
       "media_id": null
