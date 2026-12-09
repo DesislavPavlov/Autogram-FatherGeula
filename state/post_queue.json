@@ -250,9 +250,12 @@
       "file_id": "1mCkbmu60xOObACqrPf8kZ5G4uzE8XG4s",
       "file": "2026-10-17 WHY FORTY.mp4",
       "planned": "2026-12-09",
-      "status": "queued",
-      "posted_on": null,
-      "media_id": null
+      "status": "posted",
+      "posted_on": "2026-12-09",
+      "media_id": "18104592101420322",
+      "first_comment_id": "18111782458967656",
+      "permalink": "https://www.instagram.com/reel/Dgt9bNFsyEd/",
+      "caption": "Why is the number 40 everywhere in the Bible? Forty days of rain, forty years in the desert, forty days of fasting.\n\nChrist fasted forty days in the wilderness. The rain fell forty days and forty nights. Israel wandered forty years. The Church still keeps Lent for forty days.\n\nThe number keeps coming back, and it is not decoration. Again and again in Scripture, forty is the length of a trial. Long enough that the man who walks in is not the man who walks out.\n\nYou have tried to change before. A resolution. An app. A video at midnight that made you feel something. And by day three, sometimes day one, you were back where you started.\n\nNot because you are uniquely broken. Because you were trying to forge a man in a weekend. Iron is not forged in a day. Ask any blacksmith.\n\n\"And when he had fasted forty days and forty nights, he was afterward an hungred.\" Matthew 4:2.\n\nNot motivated. Not inspired. Hungry. Tested. And still standing.\n\nThe wilderness does not make a man comfortable. It makes him unbreakable.\n\nYou are not too far gone, brother. You are untrained.\n\nSave this for day three, when you want to quit."
     },
     {
       "n": 21,
@@ -555,6 +558,16 @@
       "file_id": "1BEIavSzRoJCN_bvLI7sRBIP5Xn-oCgOF",
       "file": "2026-12-06 50 - THE CROSS IN THE RIVER.mp4",
       "planned": "2027-01-13",
+      "status": "queued",
+      "posted_on": null,
+      "media_id": null
+    },
+    {
+      "n": 51,
+      "title": "Who Are You to Judge Me?",
+      "file_id": "14nz4qNgw6OOKrKnpzyH-0JvYfABr9xrA",
+      "file": "2026-12-08 51 - WHO ARE YOU TO JUDGE ME.mp4",
+      "planned": "2027-01-14",
       "status": "queued",
       "posted_on": null,
       "media_id": null
