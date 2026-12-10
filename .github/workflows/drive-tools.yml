@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       command:
-        description: "check | archive | status | share | unshare | probe"
+        description: "check | archive | status | share | unshare | probe | install-master-prompt"
         default: check
       pattern:
         description: "archive: regex of in/ file names to move to in_processed/"
@@ -37,6 +37,7 @@ jobs:
         run: |
           case "$CMD" in archive) python pipeline/drive.py archive --pattern "$PATTERN";; status) python pipeline/drive.py status --work /tmp/st && ls -R /tmp/st && for f in /tmp/st/prompts/*; do echo "--- $f"; head -c 300 "$f"; echo; done;;
             share|unshare) python pipeline/drive.py "$CMD" --id "$FILE_ID";;
+            install-master-prompt) python pipeline/drive.py install-prompt --zip prompts_src/master_prompt.md;;
             probe) URL=$(python pipeline/drive.py share --id "$FILE_ID"); sleep 5
                    curl -sSL -o /tmp/v.bin -w "http %{http_code} type %{content_type} bytes %{size_download}\n" "$URL" || true
                    file /tmp/v.bin; python pipeline/drive.py unshare --id "$FILE_ID";; *) python pipeline/drive.py check;; esac

@@ -242,6 +242,29 @@ def _num(name):
     return int(m.group(1)) if m else None
 
 
+def first_hook(text):
+    """First option under the 'On-screen hook options' heading of a script doc (the chosen hook)."""
+    import re
+    lines = (text or "").splitlines()
+    for i, line in enumerate(lines):
+        if re.search(r"on-?screen hook", line, re.I):
+            for nxt in lines[i + 1:]:
+                t = nxt.strip()
+                if not t:
+                    continue
+                if t.startswith("#"):
+                    return None
+                t = re.sub(r"^([-*•·]|\d+[.)])\s*", "", t).strip()
+                return t.strip('"“”') or None
+    return None
+
+
+def hook_key(name):
+    """Letters and digits only, so '36 - THE F.A.T.H.E.R. METHOD' and bundle slug '36_the_father_method' match."""
+    import re
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
 def cmd_status(out_dir):
     """Snapshot for Claude's daily task: queue depth, script approval state, ideas, prompts."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -262,6 +285,15 @@ def cmd_status(out_dir):
         known += [re.sub(r"^\d{4}-\d{2}-\d{2}\s+", "", pathlib.Path(f["name"]).stem)
                   for f in children(ready["id"], folders=False) if f["name"].lower().endswith(".mp4")]
     status["known_titles"] = sorted(set(known), key=lambda t: (_num(t) or 0, t))
+    # chosen on-screen hooks (first option in each approved/rendered script doc), keyed by hook_key(title)
+    hooks = {}
+    for state in ("rendered", "approved"):
+        for f in children(folder(f"{root}/scripts/{state}"), folders=False):
+            h = first_hook(export_text(f))
+            if h:
+                hooks[hook_key(pathlib.Path(f["name"]).stem if f["mimeType"] != GDOC else f["name"])] = h
+    (out_dir / "hooks.json").write_text(json.dumps(hooks, ensure_ascii=False, indent=2), encoding="utf-8")
+    status["hooks_found"] = len(hooks)
     status["next_number"] = (max(nums) + 1) if nums else 1
     status["queue_days"] = len(status["in_pairs"]) + len(status["scripts_approved"]) + len(status["scripts_pending"])
     root_files = children(folder(root), folders=False)
@@ -300,6 +332,20 @@ def cmd_share(file_id, on=True):
         print("unshared", file_id)
 
 
+def cmd_install_prompt(src, name="master_prompt.md"):
+    """Replace VO/<name> with src, keeping the previous version in VO/prompt_backups/."""
+    import datetime
+    vo = folder(vo_path())
+    old = child(vo, name)
+    if old:
+        backup = folder(vo_path() + "/prompt_backups")
+        stamp = datetime.datetime.utcnow().strftime("%Y%m%d-%H%M")
+        service().files().copy(fileId=old["id"], body={"name": f"{pathlib.Path(name).stem}_{stamp}.md",
+                                                        "parents": [backup]}, fields="id").execute()
+        print("  backup → prompt_backups/" + f"{pathlib.Path(name).stem}_{stamp}.md")
+    upload(pathlib.Path(src), vo, name)
+
+
 def cmd_check():
     about = service().about().get(fields="user(emailAddress)").execute()
     print("Token OK for", about["user"]["emailAddress"])
@@ -310,7 +356,7 @@ def cmd_check():
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["pull", "push", "deliver", "check", "archive", "status", "share", "unshare"])
+    ap.add_argument("cmd", choices=["pull", "push", "deliver", "check", "archive", "status", "share", "unshare", "install-prompt"])
     ap.add_argument("--work")
     ap.add_argument("--zip")
     ap.add_argument("--slug")
@@ -323,6 +369,8 @@ if __name__ == "__main__":
         cmd_push(pathlib.Path(a.work))
     elif a.cmd == "deliver":
         cmd_deliver(pathlib.Path(a.zip), a.slug)
+    elif a.cmd == "install-prompt":
+        cmd_install_prompt(a.zip)
     elif a.cmd in ("share", "unshare"):
         cmd_share(a.id, on=a.cmd == "share")
     elif a.cmd == "status":

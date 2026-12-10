@@ -24,15 +24,27 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
    - Whatever today's status, the bundle to build is the one on `origin/bundles`. If its slug is already in
      `origin/jobs:job/job.json`, it's done: report "no new VO today" if today's status was `nothing`, and skip to
      Part B. This also picks up a bundle that an earlier day failed to build.
-2. Extract `<slug>_input.zip` and act on the `kickoff` message as if Desislav had pasted it: read `START_HERE.md`,
-   then carry out `MASTER_PROMPT.md` exactly, including every validation it requires, producing `<slug>_flow_job.zip`.
+2. **Chosen hook:** look up the bundle in `hooks.json` on `origin/status`. Its keys are titles with letters and
+   digits only, so `36_the_father_method` → `36thefathermethod`. That value is the on-screen hook Desislav chose
+   (the first option in the script doc). Add this line to the kickoff, exactly:
+   `Chosen on-screen hook (use verbatim as TEXT_01 HOOK, do not reword or re-pick): <hook>`.
+   If there is no entry (older scripts), say so in the kickoff, and the master prompt falls back to the script's
+   own hook.
+3. Extract `<slug>_input.zip` and act on the kickoff message as if Desislav had pasted it: read `START_HERE.md`,
+   then carry out `MASTER_PROMPT.md` exactly, including every validation it requires, producing
+   `<slug>_flow_job.zip`. Before delivering, check that `edit_spec.json` `TEXT_01.content` equals the chosen hook
+   (line breaks aside). If it doesn't, fix it and re-run the validation.
    Standing rules that always apply, even if the master prompt is older than they are:
+   - Shot count follows the script (master prompt PART 8A). 20 shots is a ceiling, never a target.
+   - Everything sent to Flow uses Flow-safe wording, and the forbidden-term scan must pass (PART 10A).
+   - Father Geula stills describe only what the frame shows (PART 10). No pendant, forearms or beard where the
+     shot doesn't show them.
    - Father Geula character-sheet shots: "silent natural breathing" and "silent candle/lamp flicker",
      never "gentle natural breathing" or "flickers softly".
    - Any specific named icon/church/fresco/relic → "REAL FOOTAGE NEEDED" with a generatable fallback.
    - Flow motion prompts: positive phrasing only, no editorial instructions, fallback prompt for any shot with human faces.
    If the master prompt needs Desislav's judgment, don't guess: put the question in the notification and skip delivery.
-3. `git checkout -B jobs origin/main`, add `job/<slug>_flow_job.zip` and
+4. `git checkout -B jobs origin/main`, add `job/<slug>_flow_job.zip` and
    `job/job.json` = `{"slug": "<slug>", "zip": "<slug>_flow_job.zip", "title": "<title>"}`, commit,
    `git push --force origin jobs`. Confirm "Deliver Flow job to Drive" went green; retry once if not.
 
@@ -51,6 +63,16 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
      something else. A new angle on an old theme is fine only if the notes say what is new.
    - **Write it** exactly as `script_master_prompt.md` specifies (new idea → Job B; a pasted story/testimony →
      Job C with the story verbatim), scored for ElevenLabs v3 audio tags.
+   - **Length varies.** Pick the format that fits the idea, and don't write the same format as the last two
+     scripts (`known_titles` / `scripts_rendered`) unless the idea needs it:
+     - hammer: one verse plus a command, about 10–20 s (25–50 words)
+     - short: 25–40 s (60–100 words)
+     - standard: 45–75 s (110–190 words)
+     - long: 80–120 s (200–300 words), story or history pieces only
+     Write the format in the header line, for example `Format: short`.
+   - **Hook options:** 2–3 options, best first. The **first option is the one used** on the reel and in the
+     caption. Write hooks with no contractions ("You are", "will not", "cannot"), and write two-beat hooks as
+     plain sentences, never with arrows.
    - **Brand rules** (always): no fabricated statistics, testimonials or unverified claims; KJV only, with every
      verse checked word-for-word against two independent sources by web search (if you can't verify it, change
      or remove it); wonders and relics framed as claimed, never certified; the enemy points inward; medical
@@ -58,7 +80,7 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
    - Save as `scripts_new/<NN> - <TITLE IN CAPS>.md` in this layout (only the marked block goes to ElevenLabs):
      ```
      # <NN> - <TITLE>
-     Pillar: <pillar> · Idea: <ideas list | Claude> — <one-line idea>
+     Pillar: <pillar> · Format: <hammer|short|standard|long> · Idea: <ideas list | Claude> — <one-line idea>
 
      ## Script (exactly this goes to ElevenLabs)
      <<<SCRIPT
