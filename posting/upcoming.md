@@ -2,60 +2,78 @@ FATHER GEULA — UPCOMING CAPTIONS
 
 Edit any caption between the markers. Whatever is here at 08:40 on its day gets posted. The FIRST_COMMENT block (hashtags) is posted as the first comment. Saturdays are skipped.
 
-=== 2026-11-17 · The Manifesto ===
+=== 2026-12-13 · Structure Starvation ===
 <<<CAPTION
-Motivation won't save you. Here is what an Orthodox priest actually believes about the man who feels soft.
+Why do you have no willpower? You are not weak. You are structure-starved, and there is a difference.
 
-You were not born soft. You were made soft — by the screen, by comfort, by a thousand small surrenders you stopped noticing years ago.
+Willpower is a muscle. Modern life quietly took every heavy weight off the bar. The phone. The comfort. The endless, frictionless ease. So the muscle wasted.
 
-The shame you carry is not your enemy. It is the last honest thing left in you: the part that still remembers who you were meant to be.
+Not because you are broken. Because nothing demanded anything of you.
 
-I will not comfort you. I will tell you the truth, and what men have done about it for two thousand years. Prayer. Fasting. Iron. Cold. Silence.
+"Watch ye, stand fast in the faith, quit you like men, be strong." 1 Corinthians 16:13.
 
-Kneel. Choose. Begin.
+Quit you like men. It means act like one. Not feel like one. Act.
 
-Follow if you would rather have the truth than another morning routine.
+But a man cannot act without a structure that demands action. The man who wakes with no rule to meet and no weight on the bar drifts. Every time. Not because he is evil. Because nothing holds him to account.
+
+The cure is not a better morning routine. It is not another video. It is structure: something that puts the weight back on the bar every day, whether you feel ready or not.
+
+"The soul of the sluggard desireth, and hath nothing: but the soul of the diligent shall be made fat." Proverbs 13:4.
+
+You have been desiring, brother. It is time to be diligent.
+
+Save this for the next morning you drift.
 CAPTION>>>
 <<<FIRST_COMMENT
-#orthodoxchristian #orthodoxpriest #christianmen #prayerandfasting #easternorthodox
+#quityoulikemen #disciplineformen #christianmen #orthodoxchristian
 FIRST_COMMENT>>>
 
-=== 2026-11-18 · Why the Hebrew Name ===
+=== 2026-12-14 · Is Fasting Just Self-Harm? ===
 <<<CAPTION
-Why does a Christian priest have a Hebrew name? Geula means redemption, and the contradiction is the whole testimony.
+Is fasting just self-harm with incense? An Orthodox priest on the difference between fasting and punishing yourself.
 
-For a thousand years Israel waited for redemption. The prophets named it. The psalms bled for it.
+Self-harm is aimed at the self. It is punishment. The point is the damage.
 
-"He sent redemption unto his people: he hath commanded his covenant for ever." Psalm 111:9.
+Fasting is aimed at the appetite, and the point is freedom. You are not attacking your body. You are teaching it who gives the orders.
 
-The name I carry is not a prayer for something still coming. It says the Redeemer has already come.
+The tradition is far less dramatic than the internet version. The Church fasts from certain foods, on certain days, in community, with a priest who knows you. And every fast ends in a feast. Much of the Orthodox world is keeping the Nativity Fast right now, and on the other side of it is Christmas.
 
-Your Egypt might be a phone, or a habit you cannot say out loud. Your redemption is not a feeling, a course or a routine. It is a Person.
+Now hear this part carefully. Fasting is not for everyone. If you have struggled with food, with your weight, or with an eating disorder, this discipline is not your medicine, and any priest worth the name will tell you the same. There are other doors. Take one of those, and speak to a doctor.
 
-"Choose you this day whom ye will serve." Joshua 24:15.
+And do not fast in secret to impress yourself. That is vanity wearing an ascetic's coat.
 
-Send this to the man who thinks the waiting is still going on.
+"Moreover when ye fast, be not, as the hypocrites, of a sad countenance." Matthew 6:16.
+
+Fast to be free, brother. Not to be admired, and never to be punished.
+
+Send this to the man who asked you why Christians fast.
 CAPTION>>>
 <<<FIRST_COMMENT
-#geula #hebrewmeaning #orthodoxpriest #orthodoxchristian
+#orthodoxfasting #christianfasting #nativityfast #orthodoxchristian
 FIRST_COMMENT>>>
 
-=== 2026-11-19 · The Robber Who Became a Saint ===
+=== 2026-12-15 · The Two Soldiers on the Wall ===
 <<<CAPTION
-St Moses the Black: slave, thief and gang leader in 4th-century Egypt. The Church calls him a saint. Here is how.
+Who were St Theodore Tiron and St Theodore Stratelates? Two Roman soldiers, a recruit and a general, who would not bow.
 
-Tradition says he led some seventy-five robbers along the Nile. Hiding from the authorities, he stumbled into the desert monastery at Scetis, and the quiet of the monks broke him open.
+There is a small church in the Bulgarian village of Dobarsko, covered wall to wall in painted warriors. It is named for these two.
 
-It did not go smoothly. The violence did not leave him overnight. He struggled for years and was convinced he would never be holy enough.
+Theodore Tiron was the recruit. A young man in a Roman legion around the turn of the fourth century. Theodore Stratelates was the general. Rank, a career, the ear of powerful men. Everything to lose.
 
-When the brothers once gathered to condemn another man, he walked in carrying a leaking jug. My sins run out behind me where I cannot see them, he said, and today I have come to judge another.
+The accounts say both were ordered to sacrifice to the gods of the empire. Both refused. Both were tortured and killed for it.
 
-He died a priest, refusing to raise his hand against the raiders who killed him.
+Sit with the general a moment. The recruit had little. The general was the one they expected to comply, because men with something to lose usually do.
 
-"Where sin abounded, grace did much more abound." Romans 5:20.
+He did not.
 
-You are not too far gone, brother. Save this for the day you think you are.
+"Thou therefore endure hardness, as a good soldier of Jesus Christ." 2 Timothy 2:3.
+
+The Christians of Dobarsko built that church under an empire that ruled them. They did not fill it with gentle faces. They filled it with fighters. They were not decorating. They were reminding themselves what they were supposed to be.
+
+You become what you look at every day, brother. Choose what goes on your walls.
+
+Send this to the man who has the most to lose.
 CAPTION>>>
 <<<FIRST_COMMENT
-#mosestheblack #desertfathers #orthodoxsaints #churchhistory
+#sainttheodore #warriorsaints #dobarsko #orthodoxchristian
 FIRST_COMMENT>>>
