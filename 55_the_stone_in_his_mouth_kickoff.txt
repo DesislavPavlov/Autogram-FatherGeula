@@ -1,0 +1,2 @@
+Father Geula production job: “55 - THE STONE IN HIS MOUTH”.
+The attached 55_the_stone_in_his_mouth_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 55_the_stone_in_his_mouth_flow_job.zip.
