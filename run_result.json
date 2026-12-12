@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-12T00:11:44+00:00",
+  "run_id": "48903774095",
+  "status": "bundled",
+  "jobs": [
+    {
+      "audio": "55 - THE STONE IN HIS MOUTH.mp3",
+      "script": "55 - THE STONE IN HIS MOUTH.txt"
+    }
+  ],
+  "problems": [
+    "1 more job(s) waiting for later runs: 56 - THE THIEVES AND THE RAM.mp3"
+  ],
+  "bundles": [
+    {
+      "slug": "55_the_stone_in_his_mouth",
+      "zip": "55_the_stone_in_his_mouth_input.zip",
+      "kickoff_file": "55_the_stone_in_his_mouth_kickoff.txt",
+      "kickoff": "Father Geula production job: “55 - THE STONE IN HIS MOUTH”.\nThe attached 55_the_stone_in_his_mouth_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 55_the_stone_in_his_mouth_flow_job.zip.",
+      "mb": 2.49
+    }
+  ],
+  "moved": [
+    "55 - THE STONE IN HIS MOUTH.mp3",
+    "55 - THE STONE IN HIS MOUTH.txt"
+  ],
+  "error": null
+}
