@@ -1,8 +1,12 @@
 # **FATHER GEULA — COMPLETE VIDEO PRODUCTION MASTER PROMPT**
 
-## **Version 2.2 — Automation-Compatible Edition**
+## **Version 2.3 — Automation-Compatible Edition**
 
 All creative, timing, rendering, audio, safety, and validation rules from the established production system remain authoritative unless explicitly changed below.
+
+**What changed in 2.3**
+
+* **Pacing bands (PART 8A):** a standard reel lands at 10–14 shots. Shorts (1–6) and longs (18–20) come from shorter or longer scripts, not from cutting a standard script thinner or thicker.
 
 **What changed in 2.2**
 
@@ -574,17 +578,24 @@ From `voice_alignment`, take:
 * the number of sentences and of measured pauses ≥ 0.5 s
 * the content type (PART 3)
 
-## **Step 2 — Pick the average shot length for the content type**
+## **Step 2 — Find the reel's band from its length**
 
-| Content type | Target average generated shot | Typical shot count |
+The script's length decides which kind of reel this is. Each kind has a shot band:
+
+| Kind (by `D`) | Shot band | Average generated shot |
 | :---- | :---- | :---- |
-| Scripture hammer (≤ 20 s) | one visual idea per sentence; 4–8 s | 1–3 generated (+ BLACK) |
-| Short piece (20–40 s) | 5–7 s | 4–7 |
-| Sermon / Practical / Culture / Hard Questions | 5.5–7.5 s | D ÷ 6.5 |
-| History & Saints / story narrative | 4–6 s | D ÷ 5 |
-| Mysteries & Wonders / Places & Journeys | 6–8 s (hold longer) | D ÷ 7 |
+| Hammer (`D` ≤ ~20 s) | 1–3 generated (+ BLACK) | one visual idea per sentence |
+| Short (~20–45 s) | 4–6 | 5–7 s |
+| **Standard (~45–95 s), the usual reel** | **10–14** | 5–6.5 s |
+| Long (~95–150 s) | 18–20 | 5.5–7 s |
 
-`N ≈ D ÷ average`, rounded to the nearest whole number and clamped to 1–20. Then adjust to the script's real structure:
+The content type sets the position inside the band:
+
+* story / History & Saints: upper end (faster story beats, about 4.5–5.5 s per shot)
+* sermon / Practical / Culture / Hard Questions: middle
+* Mysteries & Wonders / Places & Journeys: lower end (longer holds)
+
+`N ≈ D ÷ average`. Choose the average so that N lands inside the band. For lengths between bands, interpolate (a 50 s piece is about 9–10). Then adjust to the script's real structure:
 
 * One complete thought that fits within 8.000 s stays **one** shot. Do not split it just to add cuts.
 * Cut on sentence boundaries and measured pauses, not mid-phrase.
@@ -593,8 +604,9 @@ From `voice_alignment`, take:
 
 ## **Step 3 — Sanity bands**
 
-* If N is more than 25 % above `D ÷ average`, either justify it in the BUILD PLAN (for example, rapid story beats) or merge shots.
-* N ≥ 18 must always be justified in the BUILD PLAN.
+* A standard-length script must not be cut below 10 shots by merging, or above 14 by padding. Deviate only with a reason in the BUILD PLAN.
+* N ≥ 18 belongs to long scripts (`D` ≥ ~95 s). Below that it must be justified.
+* No generated shot over 8.000 s still applies. If the band's lower end would force over-long shots, raise N.
 * If `D` exceeds roughly 150 s, the reel cannot be covered by 20 × 8 s of footage. Use BLACK and scripture cards where they are earned, and warn `LONG SCRIPT — consider shortening` in validation.
 
 ## **Step 4 — Distribute across batches**
@@ -2439,7 +2451,7 @@ These override all other instructions.
 | Generator batches | 4 |
 | Planned videos per batch | Max 5 |
 | Total planned generated clips | Max 20 (ceiling, not target; see PART 8A) |
-| Typical shot count | hammer 1–3 · short 4–7 · sermon D÷6.5 · story D÷5 · mysteries/places D÷7 |
+| Shot bands (by VO length) | hammer 1–3 · short 4–6 · **standard 10–14** · long 18–20 |
 | Hook | chosen hook, verbatim, as TEXT_01 |
 | Flow-bound text | PART 10A Flow-safe, scanned |
 | Max executable accents | 3 |
