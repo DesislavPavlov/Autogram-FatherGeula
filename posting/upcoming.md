@@ -2,60 +2,76 @@ FATHER GEULA — UPCOMING CAPTIONS
 
 Edit any caption between the markers. Whatever is here at 08:40 on its day gets posted. The FIRST_COMMENT block (hashtags) is posted as the first comment. Saturdays are skipped.
 
-=== 2026-11-17 · The Manifesto ===
+=== 2026-12-20 · Can I Pray If I Don't Believe Yet? ===
 <<<CAPTION
-Motivation won't save you. Here is what an Orthodox priest actually believes about the man who feels soft.
+Can I pray if I don't believe in God yet? Yes. Start tonight. A priest on praying with doubt.
 
-You were not born soft. You were made soft — by the screen, by comfort, by a thousand small surrenders you stopped noticing years ago.
+You were told that belief comes first and practice comes after. That you must settle every question in your head before you are allowed to kneel.
 
-The shame you carry is not your enemy. It is the last honest thing left in you: the part that still remembers who you were meant to be.
+That is backwards. It has kept more honest men out of the Church than any argument ever has.
 
-I will not comfort you. I will tell you the truth, and what men have done about it for two thousand years. Prayer. Fasting. Iron. Cold. Silence.
+Faith is rarely a conclusion a man reaches and then acts on. Far more often it grows in the man who started before he was certain.
 
-Kneel. Choose. Begin.
+A father brings his sick son to Christ and is asked whether he believes. His answer is one of the most honest lines in all of Scripture.
 
-Follow if you would rather have the truth than another morning routine.
+"Lord, I believe; help thou mine unbelief." Mark 9:24.
+
+Believing and doubting in the same breath. And Christ did not send him away to sort himself out first.
+
+So pray as you are. Say it plainly: I do not know if You are there. If You are, show me. That is a real prayer.
+
+You do not have to arrive believing, brother. You only have to start.
+
+Send this to the man who thinks his doubts disqualify him.
 CAPTION>>>
 <<<FIRST_COMMENT
-#orthodoxchristian #orthodoxpriest #christianmen #prayerandfasting #easternorthodox
+#prayingwithdoubt #mark924 #howtopray #orthodoxchristian
 FIRST_COMMENT>>>
 
-=== 2026-11-18 · Why the Hebrew Name ===
+=== 2026-12-21 · How to Fast Without Wrecking Yourself ===
 <<<CAPTION
-Why does a Christian priest have a Hebrew name? Geula means redemption, and the contradiction is the whole testimony.
+How to fast as a beginner without wrecking yourself: start smaller than you think you should.
 
-For a thousand years Israel waited for redemption. The prophets named it. The psalms bled for it.
+Fast like a man who intends to keep doing it for forty years, not like a man trying to win a week.
 
-"He sent redemption unto his people: he hath commanded his covenant for ever." Psalm 111:9.
+Almost every man begins too hard, collapses, and decides he is weak. He is not weak. He was badly advised.
 
-The name I carry is not a prayer for something still coming. It says the Redeemer has already come.
+So fast from something specific, on specific days, and eat normally on the others. That rhythm is not a loophole. It is the design. The Church has never asked a man to fast without end.
 
-Your Egypt might be a phone, or a habit you cannot say out loud. Your redemption is not a feeling, a course or a routine. It is a Person.
+And do not make it your identity. The moment you are telling people about it, something has already gone wrong.
 
-"Choose you this day whom ye will serve." Joshua 24:15.
+"But thou, when thou fastest, anoint thine head, and wash thy face." Matthew 6:17.
 
-Send this to the man who thinks the waiting is still going on.
+Look normal. Do not perform it. It is between you and God, brother.
+
+One more thing, said plainly. If you have any history with food or with your body, do not use fasting as cover for it. Speak to a doctor first. Any honest priest would tell you the same.
+
+Save this before you begin your first fast.
 CAPTION>>>
 <<<FIRST_COMMENT
-#geula #hebrewmeaning #orthodoxpriest #orthodoxchristian
+#christianfasting #fastingforbeginners #matthew6 #orthodoxchristian
 FIRST_COMMENT>>>
 
-=== 2026-11-19 · The Robber Who Became a Saint ===
+=== 2026-12-22 · On Being Made ===
 <<<CAPTION
-St Moses the Black: slave, thief and gang leader in 4th-century Egypt. The Church calls him a saint. Here is how.
+Is Father Geula real? No. I am an AI-made character, and you deserve to hear it from me plainly.
 
-Tradition says he led some seventy-five robbers along the Nile. Hiding from the authorities, he stumbled into the desert monastery at Scetis, and the quiet of the monks broke him open.
+A made face. A made voice. A name and a cassock, written for me. I have never bled. I have never buried a friend. I have never knelt at three in the morning with my hands shaking.
 
-It did not go smoothly. The violence did not leave him overnight. He struggled for years and was convinced he would never be holy enough.
+So why listen to an AI priest at all?
 
-When the brothers once gathered to condemn another man, he walked in carrying a leaking jug. My sins run out behind me where I cannot see them, he said, and today I have come to judge another.
+Because nothing I have told you is mine. The forty days, the prayer, the words of Moses the Black and the fathers in the desert, the Scriptures. Those men were real. They bled. And what they learned did not stop being true because a made thing repeated it.
 
-He died a priest, refusing to raise his hand against the raiders who killed him.
+A signpost has never once walked to the city. It still points the right way.
 
-"Where sin abounded, grace did much more abound." Romans 5:20.
+Now the half that matters more. I am not your priest. I cannot hear your confession or absolve you. I cannot sit with you when it all comes apart. There are men who can, real priests in real churches.
 
-You are not too far gone, brother. Save this for the day you think you are.
+"So then faith cometh by hearing, and hearing by the word of God." Romans 10:17.
+
+Take what is true here, brother. Then go and find the men who are flesh.
+
+Send this to the man who keeps asking whether any of this is real.
 CAPTION>>>
 <<<FIRST_COMMENT
-#mosestheblack #desertfathers #orthodoxsaints #churchhistory
+#aiinfluencer #orthodoxchristian #orthodoxchurch #romans1017
 FIRST_COMMENT>>>
