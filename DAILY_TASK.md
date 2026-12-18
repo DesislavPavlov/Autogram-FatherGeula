@@ -63,13 +63,17 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
      something else. A new angle on an old theme is fine only if the notes say what is new.
    - **Write it** exactly as `script_master_prompt.md` specifies (new idea → Job B; a pasted story/testimony →
      Job C with the story verbatim), scored for ElevenLabs v3 audio tags.
-   - **Length varies.** Pick the format that fits the idea, and don't write the same format as the last two
-     scripts (`known_titles` / `scripts_rendered`) unless the idea needs it:
-     - hammer: one verse plus a command, about 10–20 s (25–50 words)
-     - short: 25–40 s (60–100 words)
-     - standard: 45–75 s (110–190 words)
-     - long: 80–120 s (200–300 words), story or history pieces only
-     Write the format in the header line, for example `Format: short`.
+   - **Length follows a rhythm, loosely.** Most scripts are **standard**: about 65–90 s spoken, roughly
+     160–220 words, which builds a 10–14-shot reel. Every couple of days, break the run with one of these,
+     alternating between them:
+     - **short:** a hammer (one verse plus a command, 10–20 s, 25–50 words) or a 4–5-shot piece
+       (25–40 s, 60–100 words)
+     - **long:** 110–140 s, roughly 270–340 words, an 18–20-shot reel (stories and history suit it best)
+     As a rough guide, about 2–3 standards, then a break. That's a feel, not a quota: let the idea win when it
+     clearly wants a different length.
+     Check the recent rhythm in `state/format_log.json` on main (a JSON list of `{"n", "title", "format",
+     "words"}`; create it if it's missing) and append each new script to it in the same commit as
+     `state/used_ideas.json`. Write the format in the header line, for example `Format: standard`.
    - **Hook options:** 2–3 options, best first. The **first option is the one used** on the reel and in the
      caption. Write hooks with no contractions ("You are", "will not", "cannot"), and write two-beat hooks as
      plain sentences, never with arrows.

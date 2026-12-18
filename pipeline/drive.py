@@ -332,11 +332,17 @@ def cmd_share(file_id, on=True):
         print("unshared", file_id)
 
 
-def cmd_install_prompt(src, name="master_prompt.md"):
-    """Replace VO/<name> with src, keeping the previous version in VO/prompt_backups/."""
+def cmd_install_prompt(src, name="master_prompt.md", expect=None):
+    """Replace VO/<name> with src, keeping the previous version in VO/prompt_backups/.
+    With expect: refuse if the Drive copy no longer matches it (someone edited it in Drive)."""
     import datetime
     vo = folder(vo_path())
     old = child(vo, name)
+    if old and expect:
+        norm = lambda t: "\n".join(l.rstrip() for l in t.replace("\r\n", "\n").strip().splitlines())
+        if norm(export_text(old) or "") != norm(pathlib.Path(expect).read_text(encoding="utf-8")):
+            raise SystemExit("REFUSED: Drive's master_prompt.md was edited since the last install. "
+                             "Not overwriting. Merge the Drive edits into prompts_src/ first.")
     if old:
         backup = folder(vo_path() + "/prompt_backups")
         stamp = datetime.datetime.utcnow().strftime("%Y%m%d-%H%M")
@@ -370,7 +376,7 @@ if __name__ == "__main__":
     elif a.cmd == "deliver":
         cmd_deliver(pathlib.Path(a.zip), a.slug)
     elif a.cmd == "install-prompt":
-        cmd_install_prompt(a.zip)
+        cmd_install_prompt(a.zip, expect=a.slug)
     elif a.cmd in ("share", "unshare"):
         cmd_share(a.id, on=a.cmd == "share")
     elif a.cmd == "status":
