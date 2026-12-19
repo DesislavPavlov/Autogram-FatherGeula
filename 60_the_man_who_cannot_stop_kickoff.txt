@@ -1,0 +1,2 @@
+Father Geula production job: “60 - THE MAN WHO CANNOT STOP”.
+The attached 60_the_man_who_cannot_stop_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 60_the_man_who_cannot_stop_flow_job.zip.

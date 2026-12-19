@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-19T00:02:05+00:00",
+  "run_id": "50414767952",
+  "status": "bundled",
+  "jobs": [
+    {
+      "audio": "60 - THE MAN WHO CANNOT STOP.mp3",
+      "script": "60 - THE MAN WHO CANNOT STOP.txt"
+    }
+  ],
+  "problems": [
+    "1 more job(s) waiting for later runs: 61 - THE PRAYER AT NOON.mp3"
+  ],
+  "bundles": [
+    {
+      "slug": "60_the_man_who_cannot_stop",
+      "zip": "60_the_man_who_cannot_stop_input.zip",
+      "kickoff_file": "60_the_man_who_cannot_stop_kickoff.txt",
+      "kickoff": "Father Geula production job: “60 - THE MAN WHO CANNOT STOP”.\nThe attached 60_the_man_who_cannot_stop_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 60_the_man_who_cannot_stop_flow_job.zip.",
+      "mb": 1.19
+    }
+  ],
+  "moved": [
+    "60 - THE MAN WHO CANNOT STOP.mp3",
+    "60 - THE MAN WHO CANNOT STOP.txt"
+  ],
+  "error": null
+}
