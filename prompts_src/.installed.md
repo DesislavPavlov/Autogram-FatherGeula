@@ -1,8 +1,12 @@
 # **FATHER GEULA — COMPLETE VIDEO PRODUCTION MASTER PROMPT**
 
-## **Version 2.3 — Automation-Compatible Edition**
+## **Version 2.4 — Automation-Compatible Edition**
 
 All creative, timing, rendering, audio, safety, and validation rules from the established production system remain authoritative unless explicitly changed below.
+
+**What changed in 2.4**
+
+* **No empty batches (PART 8A, PART 12):** FlowPromptDesk rejects a batch without stills and shots, so every one of the four batches must hold at least one shot. The minimum is therefore **4 generated shots**, hammers included.
 
 **What changed in 2.3**
 
@@ -584,8 +588,8 @@ The script's length decides which kind of reel this is. Each kind has a shot ban
 
 | Kind (by `D`) | Shot band | Average generated shot |
 | :---- | :---- | :---- |
-| Hammer (`D` ≤ ~20 s) | 1–3 generated (+ BLACK) | one visual idea per sentence |
-| Short (~20–45 s) | 4–6 | 5–7 s |
+| Hammer (`D` ≤ ~20 s) | 4 generated (+ BLACK cards as needed) | one visual idea per beat, 3–5 s |
+| Short (~20–45 s) | 4–6 | 4–7 s |
 | **Standard (~45–95 s), the usual reel** | **10–14** | 5–6.5 s |
 | Long (~95–150 s) | 18–20 | 5.5–7 s |
 
@@ -595,7 +599,7 @@ The content type sets the position inside the band:
 * sermon / Practical / Culture / Hard Questions: middle
 * Mysteries & Wonders / Places & Journeys: lower end (longer holds)
 
-`N ≈ D ÷ average`. Choose the average so that N lands inside the band. For lengths between bands, interpolate (a 50 s piece is about 9–10). Then adjust to the script's real structure:
+`N ≈ D ÷ average`. Choose the average so that N lands inside the band. **N is never below 4** (one shot per batch; see Step 4). For lengths between bands, interpolate (a 50 s piece is about 9–10). Then adjust to the script's real structure:
 
 * One complete thought that fits within 8.000 s stays **one** shot. Do not split it just to add cuts.
 * Cut on sentence boundaries and measured pauses, not mid-phrase.
@@ -613,7 +617,9 @@ The content type sets the position inside the band:
 
 The four manifests still exist (PART 12). Distribute the N shots by the batching priorities.
 
-When N is small, some batches may hold only one or two shots, or none. A batch with no shots is valid: `video_generation_count: 0`, `shots: []`, and its Flow prompt says `NO SHOTS IN THIS BATCH — nothing to generate on this account.`
+**Every batch must hold at least one still and one shot.** FlowPromptDesk rejects a job with an empty batch (`expected nonempty stills[] and shots[]`). With N = 4, each batch gets exactly one shot.
+
+To reach 4 on a hammer or very short piece, use the script's own structure. Split a beat at a measured pause, or give a closing line its own detail shot (hands, light, object) instead of holding one shot longer. Never pad with a near-duplicate. A split that reuses a still across batches is not allowed (reuse groups stay in one batch), so the extra shot gets its own still.
 
 The `[⚠️SMALL]` flag (PART 12) still applies.
 
@@ -1050,7 +1056,7 @@ Each batch contains:
 
 Include `CHARACTER_SHEET` in assets **if and only if** at least one still needs it.
 
-A batch may hold zero shots when the pacing (PART 8A) needs fewer generations than the four accounts provide. It is still output, with `video_generation_count: 0` and `shots: []`.
+Every batch holds at least one still and one shot. Empty batches break FlowPromptDesk (PART 8A, Step 4).
 
 ## **Machine Manifest Schema**
 
@@ -2213,7 +2219,7 @@ Before completion, verify all of the following.
 
 * four manifests  
 * four Flow Agent prompts  
-* no batch over five planned clips  
+* no batch over five planned clips, and no empty batch (each has ≥ 1 still and ≥ 1 shot)  
 * exact `SHOT_XX.mp4` naming  
 * still dependency integrity  
 * character-sheet integrity
@@ -2451,7 +2457,7 @@ These override all other instructions.
 | Generator batches | 4 |
 | Planned videos per batch | Max 5 |
 | Total planned generated clips | Max 20 (ceiling, not target; see PART 8A) |
-| Shot bands (by VO length) | hammer 1–3 · short 4–6 · **standard 10–14** · long 18–20 |
+| Shot bands (by VO length) | hammer 4 · short 4–6 · **standard 10–14** · long 18–20 (never below 4; no empty batch) |
 | Hook | chosen hook, verbatim, as TEXT_01 |
 | Flow-bound text | PART 10A Flow-safe, scanned |
 | Max executable accents | 3 |
