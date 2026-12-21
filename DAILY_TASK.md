@@ -36,6 +36,9 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
    (line breaks aside). If it doesn't, fix it and re-run the validation.
    Standing rules that always apply, even if the master prompt is older than they are:
    - Shot count follows the script (master prompt PART 8A). 20 shots is a ceiling, never a target.
+   - **Every one of the 4 batches must hold at least one still and one shot**: FlowPromptDesk rejects empty batches,
+     so the minimum is 4 generated shots, even for a hammer. Before delivering, check this in Python
+     (`stills` and `shots` non-empty in all four `manifests/BATCH_0X.json`), along with the other validations.
    - Everything sent to Flow uses Flow-safe wording, and the forbidden-term scan must pass (PART 10A).
    - Father Geula stills describe only what the frame shows (PART 10). No pendant, forearms or beard where the
      shot doesn't show them.
