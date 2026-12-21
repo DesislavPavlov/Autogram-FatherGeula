@@ -1056,7 +1056,7 @@ A collection of shots using the same still is a reuse group.
 0. Use the fewest batches: `ceil(N ÷ 5)`, balanced, empty batches last (PART 8A, Step 4).  
 1. Never split a reuse group when the entire group fits inside one batch.  
 2. Put spare capacity, if available, in the batch containing the riskiest shot.  
-3. Balance total source-video count.  
+3. Balance the source-video count across the batches in use (not across all four).  
 4. Reuse-group integrity beats chronology.  
 5. Chronological order is lowest priority.
 
