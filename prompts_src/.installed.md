@@ -1,8 +1,12 @@
 # **FATHER GEULA — COMPLETE VIDEO PRODUCTION MASTER PROMPT**
 
-## **Version 2.5 — Automation-Compatible Edition**
+## **Version 2.6 — Automation-Compatible Edition**
 
 All creative, timing, rendering, audio, safety, and validation rules from the established production system remain authoritative unless explicitly changed below.
+
+**What changed in 2.6**
+
+* **Bell timing (PART 18):** `SFX_BELL` fires exactly at the start of the **final shot**, the end card, as the renderer requires. If a spoken BLACK shot comes before the end card, the bell still waits for the end card.
 
 **What changed in 2.5**
 
@@ -1691,6 +1695,11 @@ Maximum three executable accents per video:
 * `SFX_BREATH`
 
 `SFX_BELL` is reserved for the final cut to black and should not be used routinely.
+
+**Exact rule (the renderer rejects anything else):** `SFX_BELL` must trigger at the start of the **last shot in the timeline**, the BLACK end card, within one frame. Use the same anchor that starts the end card, which is usually `{"type": "VO_AUDIO_END"}` (the end card starts with `PREVIOUS_SHOT_END` right after the narration).
+
+* If the reel cuts to black *before* the narration ends (a BLACK shot carrying the last spoken words, followed by the end card), that earlier cut is **not** the final cut. The bell goes on the end card's start, not on `AFTER "<last generated phrase>"`.
+* At most one `SFX_BELL`, and none elsewhere.
 
 Three is a maximum, not a goal.
 
