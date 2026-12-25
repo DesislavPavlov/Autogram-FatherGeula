@@ -48,6 +48,12 @@ GitHub's cron is unreliable, so `align.yml` has no schedule: this task starts it
    - Any specific named icon/church/fresco/relic → "REAL FOOTAGE NEEDED" with a generatable fallback.
    - Flow motion prompts: positive phrasing only, no editorial instructions, fallback prompt for any shot with human faces.
    If the master prompt needs Desislav's judgment, don't guess: put the question in the notification and skip delivery.
+   **Then run the renderer-rule checker on the finished job folder, and deliver only on PASS:**
+   `python pipeline/check_job.py <job folder> --hook "<chosen hook>"`. It applies FlowPromptDesk's own render checks:
+   unique anchors, a frame-exact timeline, the end card last, `SFX_BELL` at the start of the end card, text and
+   cover inside their shots. It also checks fewest-batches packing, the manifests and job_manifest agreeing, and the
+   Flow-safe scan. Fix every ERROR it reports, rebuild the zip and run it again.
+
 4. `git checkout -B jobs origin/main`, add `job/<slug>_flow_job.zip` and
    `job/job.json` = `{"slug": "<slug>", "zip": "<slug>_flow_job.zip", "title": "<title>"}`, commit,
    `git push --force origin jobs`. Confirm "Deliver Flow job to Drive" went green; retry once if not.
