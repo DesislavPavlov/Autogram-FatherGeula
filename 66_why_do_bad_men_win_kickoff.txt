@@ -1,0 +1,2 @@
+Father Geula production job: “66 - WHY DO BAD MEN WIN”.
+The attached 66_why_do_bad_men_win_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 66_why_do_bad_men_win_flow_job.zip.

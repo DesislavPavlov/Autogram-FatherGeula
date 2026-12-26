@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-12-26T00:01:44+00:00",
+  "run_id": "51867831142",
+  "status": "bundled",
+  "jobs": [
+    {
+      "audio": "66 - WHY DO BAD MEN WIN.mp3",
+      "script": "66 - WHY DO BAD MEN WIN.txt"
+    }
+  ],
+  "problems": [
+    "1 more job(s) waiting for later runs: 67 - HOW TO MAKE THE SIGN OF THE CROSS.mp3"
+  ],
+  "bundles": [
+    {
+      "slug": "66_why_do_bad_men_win",
+      "zip": "66_why_do_bad_men_win_input.zip",
+      "kickoff_file": "66_why_do_bad_men_win_kickoff.txt",
+      "kickoff": "Father Geula production job: “66 - WHY DO BAD MEN WIN”.\nThe attached 66_why_do_bad_men_win_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 66_why_do_bad_men_win_flow_job.zip.",
+      "mb": 1.76
+    }
+  ],
+  "moved": [
+    "66 - WHY DO BAD MEN WIN.mp3",
+    "66 - WHY DO BAD MEN WIN.txt"
+  ],
+  "error": null
+}
