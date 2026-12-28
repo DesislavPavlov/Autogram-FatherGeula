@@ -446,9 +446,11 @@
       "file_id": "1Zr78jH8g5uNbUubpPCMhfjeLgCLVDWIP",
       "file": "2026-11-12 35 - A BODY WITHOUT A SKELETON.mp4",
       "planned": "2026-12-27",
-      "status": "queued",
-      "posted_on": null,
-      "media_id": null
+      "status": "posted",
+      "posted_on": "2026-12-28",
+      "media_id": "18116411417577973",
+      "caption": "Why do you know exactly what to do, and still do none of it? A priest on the man without a rule.\n\nYou have the muscle. The knowledge. The desire. Every man does. But desire without a frame is just weight with nowhere to go.\n\nThe man who wakes up knowing what he should do and does none of it is not lazy. He is not broken. He is boneless.\n\n\"He that hath no rule over his own spirit is like a city that is broken down, and without walls.\" Proverbs 25:28.\n\nA city without walls does not fall because the enemy is strong. It falls because nothing holds it together.\n\nThe enemy is not the algorithm, and it is not your past. It is the softness that was installed in you, and that softness answers to you now.\n\nPotential does not save a man. A rule of life does. A few fixed things, kept every day whether you feel like it or not. It gives shape to the muscle and direction to the desire. Without it, you do not collapse all at once. You collapse slowly, quietly, into a formless version of yourself.\n\nThe question is not whether you want to be strong. It is whether you will submit to something harder than your excuses.\n\nSave this. Then write down one rule you will keep tomorrow, and keep it.",
+      "first_comment_id": "18104196155439883"
     },
     {
       "n": 36,
@@ -748,6 +750,16 @@
       "file_id": "1xXrI_Y2-KKmjQSlqb_seL7Xd0zTxyYCV",
       "file": "2026-12-25 65 - THE OIL PRESS.mp4",
       "planned": "2027-01-31",
+      "status": "queued",
+      "posted_on": null,
+      "media_id": null
+    },
+    {
+      "n": 66,
+      "title": "Why Do Bad Men Win",
+      "file_id": "1bpA8mQjmRxlBePeMyQTdzS6_E7AzfPt6",
+      "file": "2026-12-27 66 - WHY DO BAD MEN WIN.mp4",
+      "planned": "2027-02-01",
       "status": "queued",
       "posted_on": null,
       "media_id": null
