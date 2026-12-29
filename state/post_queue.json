@@ -462,7 +462,7 @@
       "status": "queued",
       "posted_on": null,
       "media_id": null,
-      "gate": "Phase 3 launch asset: confirm with Desislav that the product is live before posting"
+      "gate_cleared": "Desislav, 2026-12-30: \"You can continue with any upload from now on\" (was: Phase 3 launch asset: confirm with Desislav that the product is live before posting)"
     },
     {
       "n": 37,
