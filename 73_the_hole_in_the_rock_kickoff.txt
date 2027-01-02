@@ -1,0 +1,2 @@
+Father Geula production job: “73 - THE HOLE IN THE ROCK”.
+The attached 73_the_hole_in_the_rock_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 73_the_hole_in_the_rock_flow_job.zip.
