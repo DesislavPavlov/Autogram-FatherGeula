@@ -1,0 +1,28 @@
+{
+  "created_utc": "2027-01-02T00:02:00+00:00",
+  "run_id": "53219954083",
+  "status": "bundled",
+  "jobs": [
+    {
+      "audio": "73 - THE HOLE IN THE ROCK.mp3",
+      "script": "73 - THE HOLE IN THE ROCK.txt"
+    }
+  ],
+  "problems": [
+    "1 more job(s) waiting for later runs: 74 - THE CHURCH IS FULL OF HYPOCRITES.mp3"
+  ],
+  "bundles": [
+    {
+      "slug": "73_the_hole_in_the_rock",
+      "zip": "73_the_hole_in_the_rock_input.zip",
+      "kickoff_file": "73_the_hole_in_the_rock_kickoff.txt",
+      "kickoff": "Father Geula production job: “73 - THE HOLE IN THE ROCK”.\nThe attached 73_the_hole_in_the_rock_input.zip is a complete input bundle. Unzip it, read START_HERE.md, then carry out MASTER_PROMPT.md exactly, using the bundle's files as the inputs it lists. Deliver 73_the_hole_in_the_rock_flow_job.zip.",
+      "mb": 0.88
+    }
+  ],
+  "moved": [
+    "73 - THE HOLE IN THE ROCK.mp3",
+    "73 - THE HOLE IN THE ROCK.txt"
+  ],
+  "error": null
+}
